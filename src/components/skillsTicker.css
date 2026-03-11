@@ -1,0 +1,31 @@
+.skills-ticker {
+  overflow: hidden;
+  width: 100%;
+  background: var(--bg-secondary);
+  padding: 1rem 0;
+}
+
+.ticker-track {
+  display: flex;
+  gap: 2rem;
+  animation: scroll 20s linear infinite;
+}
+
+.ticker-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.ticker-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
